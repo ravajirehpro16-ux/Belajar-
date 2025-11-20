@@ -1,147 +1,164 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Profil Ravael Jireh Iham Sitinjak</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SPK Diagnosa Tanaman Nilam</title>
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0; padding:0; background:#f0f4f8;
+}
+header {
+    background:#2e8b57; color:white; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000;
+}
+header h1 { margin:0; font-size:22px; }
+nav a {
+    color:white; text-decoration:none; margin-left:15px; font-weight:bold;
+    transition:0.3s;
+}
+nav a:hover { color:#a8e6a1; }
 
-    body {
-      font-family: 'Poppins', sans-serif;
-      line-height: 1.6;
-      color: #333;
-    }
+section { padding:30px 20px; max-width:900px; margin:auto; }
+h2 { text-align:center; color:#333; margin-bottom:25px; }
 
-    header {
-      background: linear-gradient(135deg, #007bff, #00d4ff);
-      color: white;
-      text-align: center;
-      padding: 80px 20px;
-    }
+/* Profil card kecil */
+.profile-container { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:50px; }
+.profile-card { background:white; padding:10px; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.1); width:150px; text-align:center; font-size:13px; }
 
-    header img {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      border: 4px solid white;
-      margin-bottom: 20px;
-    }
-
-    header h1 {
-      font-size: 2.5rem;
-    }
-
-    header p {
-      font-size: 1.1rem;
-      opacity: 0.9;
-    }
-
-    section {
-      padding: 60px 20px;
-      max-width: 900px;
-      margin: auto;
-    }
-
-    .about, .skills, .contact {
-      margin-bottom: 60px;
-    }
-
-    h2 {
-      text-align: center;
-      color: #007bff;
-      margin-bottom: 20px;
-    }
-
-    .skills ul {
-      list-style: none;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
-
-    .skills li {
-      background: #f0f0f0;
-      padding: 10px 20px;
-      margin: 10px;
-      border-radius: 20px;
-      transition: 0.3s;
-    }
-
-    .skills li:hover {
-      background: #007bff;
-      color: white;
-    }
-
-    .contact a {
-      display: inline-block;
-      margin: 10px;
-      text-decoration: none;
-      color: #007bff;
-      border: 1px solid #007bff;
-      padding: 10px 20px;
-      border-radius: 25px;
-      transition: 0.3s;
-    }
-
-    .contact a:hover {
-      background: #007bff;
-      color: white;
-    }
-
-    footer {
-      text-align: center;
-      background: #f8f8f8;
-      padding: 20px;
-      font-size: 0.9rem;
-      color: #555;
-    }
-  </style>
+/* Diagnosa */
+.pilihan-container { display:flex; flex-direction:column; gap:15px; margin-bottom:20px; }
+select { padding:8px; font-size:14px; border-radius:6px; border:1px solid #ccc; }
+button { display:block; margin:15px auto; padding:10px 25px; font-size:14px; border:none; border-radius:8px; background:#2e8b57; color:white; cursor:pointer; transition:0.3s; }
+button:hover { background:#276e49; }
+.hasil { margin-top:20px; padding:15px; border-radius:10px; background:#e0f7e0; border-left:5px solid #2e8b57; display:none; font-size:14px; }
+</style>
 </head>
 <body>
 
-  <header>
-    <img src="https://via.placeholder.com/150" alt="Foto Profil">
-    <h1>Ravael Jireh Iham Sitinjak</h1>
-    <p>Web Developer | Desainer | Freelancer</p>
-  </header>
+<header>
+<h1>SPK Tanaman Nilam</h1>
+<nav>
+    <a href="#profil">Profil</a>
+    <a href="#diagnosa">Diagnosa</a>
+    <a href="#tentang">Tentang</a>
+</nav>
+</header>
 
-  <section class="about" id="about">
-    <h2>Tentang Saya</h2>
-    <p style="text-align:center;">Halo! Saya Ravael Jireh Iham Sitinjak, seorang pengembang web yang bersemangat dalam menciptakan pengalaman digital yang menarik dan responsif. Saya senang belajar hal-hal baru di dunia teknologi dan desain.</p>
-  </section>
-
-  <section class="skills" id="skills">
-    <h2>Keterampilan</h2>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>React</li>
-      <li>UI/UX Design</li>
-      <li>Figma</li>
-    </ul>
-  </section>
-
-  <section class="contact" id="contact">
-    <h2>Kontak</h2>
-    <div style="text-align:center;">
-      <a href="mailto:emailanda@example.com">Email</a>
-      <a href="https://linkedin.com/in/username" target="_blank">LinkedIn</a>
-      <a href="https://github.com/username" target="_blank">GitHub</a>
+<!-- Profil tim -->
+<section id="profil">
+<h2>Profil Tim Pembuat</h2>
+<div class="profile-container">
+    <div class="profile-card">
+        <h3>Naya Gisela Pulisir</h3>
+        <p>NIM: 250311080012</p>
+        <p>Jurusan Pertanian</p>
+        <p>Prodi Agroteknologi</p>
+        <p>Universitas Sam Ratulangi</p>
     </div>
-  </section>
+    <div class="profile-card">
+        <h3>Nivia Gloria Aguw</h3>
+        <p>NIM: 250311080013</p>
+        <p>Jurusan Pertanian</p>
+        <p>Prodi Agroteknologi</p>
+        <p>Universitas Sam Ratulangi</p>
+    </div>
+    <div class="profile-card">
+        <h3>Prayer H. M. Gonie</h3>
+        <p>NIM: 250311080014</p>
+        <p>Jurusan Pertanian</p>
+        <p>Prodi Agroteknologi</p>
+        <p>Universitas Sam Ratulangi</p>
+    </div>
+    <div class="profile-card">
+        <h3>Ravael J. I. Sitinjak</h3>
+        <p>NIM: 250311080015</p>
+        <p>Jurusan Pertanian</p>
+        <p>Prodi Agroteknologi</p>
+        <p>Universitas Sam Ratuangi</p>
+    </div>
+    <div class="profile-card">
+        <h3>Atalia G. M. Pasla</h3>
+        <p>NIM: 250311080017</p>
+        <p>Jurusan Pertanian</p>
+        <p>Prodi Agroteknologi</p>
+        <p>Universitas Sam Ratulangi</p>
+    </div>
+</div>
+</section>
 
-  <footer>
-    © 2025 Ravael Jireh Iham Sitinjak. Semua hak dilindungi.
-  </footer>
+<!-- Diagnosa -->
+<section id="diagnosa">
+<h2>Diagnosa Penyakit Tanaman Nilam</h2>
+<div class="pilihan-container" id="pilihanContainer"></div>
+<button onclick="diagnosa()">Diagnosa Sekarang</button>
+<div class="hasil" id="hasil"></div>
+</section>
+
+<!-- Tentang -->
+<section id="tentang">
+<h2>Tentang SPK</h2>
+<p>Website ini adalah Sistem Pakar Diagnosa Penyakit Tanaman Nilam berbasis rule-based, membantu petani mengetahui penyakit dan gejala tanaman nilam dengan cepat dan interaktif.</p>
+</section>
+
+<script>
+// ===== DATA PENYAKIT & GEJALA =====
+const penyakitList = [
+    { nama: "Busuk Pangkal Batang (BPB) – Ganoderma boninense", gejala: ["Daun tua menguning","Daun muda tumbuh kecil dan kaku","Pangkal batang membusuk","Jamur berbentuk kipas muncul pada batang","Tanaman tumbang dan mati"] },
+    { nama: "Penyakit Layu (Wilt Disease)", gejala: ["Daun layu dan kusam","Pertumbuhan sangat lambat","Pelepah mengering pada bagian ujung","Akar membusuk","Tanaman mati perlahan"] },
+    { nama: "Bercak Daun Helminthosporium", gejala: ["Bercak cokelat pada daun","Tepi bercak berwarna lebih gelap","Bercak melebar dan mengering","Daun menjadi rapuh","Penurunan fotosintesis"] },
+    { nama: "Kuning Letal (LYD)", gejala: ["Daun bawah menguning total","Buah muda gugur","Jantung kelapa (umbut) membusuk","Daun muda tidak berkembang","Tanaman mati dalam beberapa bulan"] },
+    { nama: "Busuk Umbut (Bud Rot) – Phytophthora palmivora", gejala: ["Daun muda (spear leaf) mengering","Ujung daun cokelat dan busuk","Umput berbau busuk","Pertumbuhan terhenti","Tajuk runtuh"] },
+    { nama: "Karat Daun Kelapa", gejala: ["Bintik-bintik jingga pada daun","Permukaan daun berdebu (spora jamur)","Daun menguning","Daun mengering dari ujung","Produksi menurun"] },
+    { nama: "Antraknosa (Colletotrichum sp.)", gejala: ["Bercak hitam kecil pada daun atau buah muda","Bercak membesar membentuk lingkaran","Daun tampak berkerut","Buah muda gugur","Pertumbuhan terganggu"] },
+    { nama: "Busuk Akar (Root Rot)", gejala: ["Akar hitam dan busuk","Tanaman mudah layu","Daun menguning","Pertumbuhan terhambat","Tanaman roboh"] },
+    { nama: "Jamur Upas (Upasia Salmonicolor)", gejala: ["Batang muncul benang jamur merah muda","Daun layu tanpa sebab","Batang mengering","Cabang atau pelepah mudah patah","Tanaman melemah"] },
+    { nama: "Penyakit oleh Nematoda Akar", gejala: ["Akar bermutasi (bintil/gall)","Daun pucat","Pertumbuhan sangat lambat","Tanaman sulit menyerap air","Produksi tandan menurun"] }
+];
+
+let allGejala = [];
+penyakitList.forEach(p => p.gejala.forEach(g => { if(!allGejala.includes(g)) allGejala.push(g); }));
+
+const pilihanContainer = document.getElementById("pilihanContainer");
+for(let i=1;i<=5;i++){
+    const select = document.createElement("select");
+    select.id = "pilihan"+i;
+    const optionDefault = document.createElement("option");
+    optionDefault.value = "";
+    optionDefault.textContent = "Pilihan "+i;
+    select.appendChild(optionDefault);
+    allGejala.forEach(g => {
+        const option = document.createElement("option");
+        option.value = g; option.textContent = g;
+        select.appendChild(option);
+    });
+    pilihanContainer.appendChild(select);
+}
+
+// ===== DIAGNOSA =====
+function diagnosa(){
+    const selected = [];
+    for(let i=1;i<=5;i++){
+        const val = document.getElementById("pilihan"+i).value;
+        if(val) selected.push(val);
+    }
+    if(selected.length === 0){ alert("Pilih minimal 1 gejala."); return; }
+
+    let nilaiTertinggi = 0, penyakitTerpilih = penyakitList[0].nama;
+    penyakitList.forEach(p=>{
+        const cocok = p.gejala.filter(g=>selected.includes(g)).length;
+        if(cocok>nilaiTertinggi){ nilaiTertinggi=cocok; penyakitTerpilih=p.nama; }
+    });
+    const hasilDiv = document.getElementById("hasil");
+    hasilDiv.innerHTML = `
+        <h3>Hasil Diagnosa:</h3>
+        <b>Penyakit yang paling mungkin:</b> <span style="color:#2e8b57; font-size:16px;">${penyakitTerpilih}</span><br>
+        <b>Jumlah gejala cocok:</b> ${nilaiTertinggi}<br>
+        <b>Gejala dipilih:</b> <br>– ${selected.join("<br>– ")}
+    `;
+    hasilDiv.style.display="block";
+}
+</script>
 
 </body>
 </html>
-
-
