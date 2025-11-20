@@ -7,31 +7,45 @@
 <style>
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    margin:0; padding:0; background:#f0f4f8;
+    margin:0; padding:0; background: linear-gradient(to bottom, #eaf6ea, #d0edd0);
+    color:#333;
 }
 header {
-    background:#2e8b57; color:white; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000;
+    background: linear-gradient(90deg, #2e8b57, #60c96b);
+    color:white; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
-header h1 { margin:0; font-size:22px; }
+header h1 { margin:0; font-size:22px; text-shadow: 1px 1px 2px rgba(0,0,0,0.2); }
 nav a {
-    color:white; text-decoration:none; margin-left:15px; font-weight:bold;
-    transition:0.3s;
+    color:white; text-decoration:none; margin-left:15px; font-weight:bold; transition:0.3s; padding:6px 12px; border-radius:6px;
 }
-nav a:hover { color:#a8e6a1; }
+nav a:hover { background: rgba(255,255,255,0.2); }
 
-section { padding:30px 20px; max-width:900px; margin:auto; }
-h2 { text-align:center; color:#333; margin-bottom:25px; }
+section { padding:40px 20px; max-width:900px; margin:auto; border-radius:12px; margin-bottom:30px; }
+h2 { text-align:center; margin-bottom:25px; text-shadow: 1px 1px 2px rgba(0,0,0,0.1); }
 
-/* Profil card kecil */
-.profile-container { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-bottom:50px; }
-.profile-card { background:white; padding:10px; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.1); width:150px; text-align:center; font-size:13px; }
+/* Profil card kecil dengan gradasi */
+.profile-container { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+.profile-card {
+    background: linear-gradient(to bottom right, #ffffff, #d0f0c0);
+    padding:12px; border-radius:12px; width:160px; text-align:center; font-size:13px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15); transition:0.3s;
+}
+.profile-card:hover { transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.25); }
+.profile-card h3 { margin:5px 0; color:#2e8b57; font-size:14px; }
+.profile-card p { margin:2px 0; color:#333; }
 
 /* Diagnosa */
+#diagnosa { background: linear-gradient(to bottom, #f0fff0, #e0f7e0); padding:30px; border-radius:12px; }
 .pilihan-container { display:flex; flex-direction:column; gap:15px; margin-bottom:20px; }
 select { padding:8px; font-size:14px; border-radius:6px; border:1px solid #ccc; }
-button { display:block; margin:15px auto; padding:10px 25px; font-size:14px; border:none; border-radius:8px; background:#2e8b57; color:white; cursor:pointer; transition:0.3s; }
-button:hover { background:#276e49; }
-.hasil { margin-top:20px; padding:15px; border-radius:10px; background:#e0f7e0; border-left:5px solid #2e8b57; display:none; font-size:14px; }
+button { display:block; margin:15px auto; padding:10px 25px; font-size:14px; border:none; border-radius:8px; cursor:pointer;
+    background: linear-gradient(90deg, #2e8b57, #60c96b); color:white; transition:0.3s; font-weight:bold; }
+button:hover { background: linear-gradient(90deg, #60c96b, #2e8b57); box-shadow:0 4px 12px rgba(0,0,0,0.25); }
+.hasil { margin-top:20px; padding:15px; border-radius:10px; background: #d4f1d4; border-left:5px solid #2e8b57; display:none; font-size:14px; }
+
+/* Tentang */
+#tentang { background: linear-gradient(to bottom, #f9fff9, #e0f0d9); padding:30px; border-radius:12px; }
 </style>
 </head>
 <body>
@@ -64,21 +78,21 @@ button:hover { background:#276e49; }
         <p>Universitas Sam Ratulangi</p>
     </div>
     <div class="profile-card">
-        <h3>Prayer H. M. Gonie</h3>
+        <h3>Prayer Hiskia M. Gonie</h3>
         <p>NIM: 250311080014</p>
         <p>Jurusan Pertanian</p>
         <p>Prodi Agroteknologi</p>
         <p>Universitas Sam Ratulangi</p>
     </div>
     <div class="profile-card">
-        <h3>Ravael J. I. Sitinjak</h3>
+        <h3>Ravael Jireh I. Sitinjak</h3>
         <p>NIM: 250311080015</p>
         <p>Jurusan Pertanian</p>
         <p>Prodi Agroteknologi</p>
-        <p>Universitas Sam Ratuangi</p>
+        <p>Universitas Sam Ratulangi</p>
     </div>
     <div class="profile-card">
-        <h3>Atalia G. M. Pasla</h3>
+        <h3>Atalia Grasella M. Pasla</h3>
         <p>NIM: 250311080017</p>
         <p>Jurusan Pertanian</p>
         <p>Prodi Agroteknologi</p>
@@ -98,7 +112,7 @@ button:hover { background:#276e49; }
 <!-- Tentang -->
 <section id="tentang">
 <h2>Tentang SPK</h2>
-<p>Website ini adalah Sistem Pakar Diagnosa Penyakit Tanaman Nilam berbasis rule-based, membantu petani mengetahui penyakit dan gejala tanaman nilam dengan cepat dan interaktif.</p>
+<p>Website ini adalah Sistem Pakar Diagnosa Penyakit Tanaman Nilam berbasis rule-based. Membantu petani mengetahui penyakit dan gejala tanaman nilam secara cepat dan interaktif dengan tampilan yang estetik.</p>
 </section>
 
 <script>
